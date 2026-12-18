@@ -792,9 +792,7 @@
             <span class="text-xs font-extrabold text-emerald-700 dark:text-emerald-300">
               <i class="fa-brands fa-whatsapp text-base ml-1"></i>كود تأكيد رقم الطالب
             </span>
-            <a id="wa-send-link" href="#" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold transition">
-              فتح واتساب
-            </a>
+            
           </div>
           <p class="text-[11px] text-slate-600 dark:text-slate-300">
             تم إرسال كود تحقق مكون من 6 أرقام إلى رقم الطالب فقط. أدخله هنا لتأكيد التسجيل:
@@ -824,9 +822,7 @@
             <span class="text-xs font-extrabold text-emerald-700 dark:text-emerald-300">
               <i class="fa-brands fa-whatsapp text-base ml-1"></i>كود تأكيد رقم الأدمن عبر واتساب
             </span>
-            <a id="admin-login-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold transition">
-              فتح واتساب
-            </a>
+            
           </div>
           <p class="text-[11px] text-slate-600 dark:text-slate-300">
             تم إرسال رمز تحقق من 6 أرقام لرقم الأدمن. أدخله هنا لتأكيد الدخول:
@@ -849,7 +845,7 @@
           <i class="fa-solid fa-user-shield text-2xl text-amber-400"></i>
           <div>
             <h3 class="font-black text-base sm:text-lg">لوحة تحكم الأدمن</h3>
-            <p class="text-[11px] text-slate-300">الطلاب والدرجات • أكواد الدخول • أرقام الأدمن والباسورد</p>
+            <p class="text-[11px] text-slate-300">الطلاب والدرجات • أكواد الدخول • النسخ الاحتياطي والأمان</p>
           </div>
         </div>
         <button type="button" onclick="closeAdminModal()" class="p-2 rounded-xl hover:bg-white/10 transition" aria-label="إغلاق لوحة الأدمن"><i class="fa-solid fa-xmark text-lg"></i></button>
@@ -864,7 +860,7 @@
           <div id="admin-gate-otp-section" class="hidden p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 space-y-2 text-right">
             <div class="flex items-center justify-between gap-2">
               <span class="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-300"><i class="fa-brands fa-whatsapp ml-1"></i>رمز واتساب للأدمن</span>
-              <a id="admin-gate-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="px-2 py-0.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[10px] font-bold">فتح واتساب</a>
+              
             </div>
             <input id="admin-gate-otp-input" type="text" maxlength="6" placeholder="رمز التحقق (6 أرقام)" class="w-full px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-emerald-300 dark:border-emerald-700 text-center font-mono font-black tracking-widest text-xs" dir="ltr">
           </div>
@@ -882,7 +878,7 @@
             <i class="fa-solid fa-key ml-1"></i>أكواد الطلاب
           </button>
           <button type="button" onclick="switchAdminTab('admins')" id="admin-tab-admins" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 transition">
-            <i class="fa-solid fa-user-lock ml-1"></i>أرقام الأدمن والباسورد
+            <i class="fa-solid fa-user-lock ml-1"></i>النسخ الاحتياطي والأمان
           </button>
         </div>
 
@@ -959,7 +955,7 @@
           </div>
         </div>
 
-        <!-- Tab 3: Admin Phones & Unified Password -->
+        <!-- Tab 3: Backup / sync / security -->
         <div id="admin-panel-admins" class="hidden space-y-5">
           <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-3">
             <h4 class="font-extrabold text-sm"><i class="fa-solid fa-floppy-disk ml-1"></i>نسخة احتياطية (الأكواد والطلاب والدرجات)</h4>
@@ -987,35 +983,9 @@
             </div>
             <div id="admin-security-alerts" class="space-y-1.5 max-h-48 overflow-y-auto"></div>
           </div>
-          <div class="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 space-y-3">
-            <h4 class="font-extrabold text-sm text-amber-800 dark:text-amber-300">تغيير كلمة المرور الموحدة للأدمن</h4>
-            <div class="flex flex-wrap gap-2">
-              <input id="new-admin-password" type="password" placeholder="كلمة المرور الجديدة" class="flex-1 min-w-[180px] px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-sm">
-              <button type="button" onclick="updateAdminPassword()" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-900 font-extrabold text-sm">حفظ الباسورد الموحد</button>
-            </div>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-3">
-            <h4 class="font-extrabold text-sm">الأرقام المصرح لها بالدخول كأدمن</h4>
-            <div class="flex flex-wrap gap-2">
-              <input id="new-admin-phone" type="tel" placeholder="مثال: 01012345678" class="flex-1 min-w-[180px] px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-sm font-mono" dir="ltr">
-              <button type="button" onclick="addAdminPhone()" class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm"><i class="fa-solid fa-plus ml-1"></i>إضافة رقم أدمن</button>
-            </div>
-            <div id="admin-phones-list" class="flex flex-wrap gap-2 pt-2"></div>
-          </div>
-
-          <div class="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 space-y-3">
-            <h4 class="font-extrabold text-sm text-emerald-800 dark:text-emerald-300">
-              <i class="fa-brands fa-whatsapp ml-1"></i>إعدادات الإرسال التلقائي لكود الواتساب (اختياري - عبر UltraMsg)
-            </h4>
-            <p class="text-[11px] text-slate-600 dark:text-slate-300">
-              ضع بيانات حسابك في UltraMsg (أو أي بوابة واتساب) ليصل الكود للطالب تلقائياً بدون تدخل منك.
-            </p>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <input id="wa-instance-id" type="text" placeholder="Instance ID (مثال: instance12345)" class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-sm font-mono" dir="ltr">
-              <input id="wa-token" type="password" placeholder="API Token" class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-sm font-mono" dir="ltr">
-            </div>
-            <button type="button" onclick="saveWhatsAppConfig()" class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm">حفظ إعدادات الواتساب التلقائي</button>
+          <div class="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 space-y-1.5">
+            <h4 class="font-extrabold text-sm text-amber-800 dark:text-amber-300"><i class="fa-solid fa-shield-halved ml-1"></i>إعدادات الأمان</h4>
+            <p class="text-[11px] text-slate-600 dark:text-slate-300">باسورد الأدمن وأرقام الأدمن وبيانات UltraMsg محفوظة كأسرار في Supabase (وليس في المتصفح). لتغييرها استخدم الأمر: <span dir="ltr" class="font-mono">supabase secrets set ADMIN_PASSWORD=... ADMIN_PHONES=...</span></p>
           </div>
         </div>
       </div>
@@ -1223,9 +1193,9 @@
     let mascotDragState = null;
     let mascotSuppressNextClick = false;
     let pendingOtpData = null;
-    // ===== إعدادات Supabase (املأها بعد إنشاء المشروع) =====
-    const SUPABASE_URL = 'https://ccpaifktoimbxjxnmzvu.supabase.co';
-    const SUPABASE_ANON_KEY = 'sb_publishable_V2rsMKLgUFm8j5yMfGzE1Q_wOig7_2m';
+    // ===== إعدادات Supabase (المفتاح العام فقط؛ الأسرار في الـ Edge Functions) =====
+    const SUPABASE_URL = 'https://pexdbnvymnspwlerkylt.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_eQh9eSE64Pt49V9V2SD-ng_6tp7BHs_';
     async function callOtpApi(fn, body) {
       try {
         const res = await fetch(`${SUPABASE_URL}/functions/v1/${fn}`, {
@@ -1238,6 +1208,22 @@
     }
     let pendingAdminOtpData = null;
     let isAdminSession = false;
+    let adminToken = null;
+    const ADMIN_TOKEN_KEY = 'bayco_admin_token';
+    // تنظيف أي بيانات حساسة قديمة كانت متخزنة في المتصفح
+    ['prog_bacc_wa_config_v1', 'prog_bacc_admin_password_v1', 'prog_bacc_admin_phones_v1'].forEach(k => { try { localStorage.removeItem(k); } catch {} });
+    function setAdminToken(t) {
+      adminToken = t || null;
+      try { t ? sessionStorage.setItem(ADMIN_TOKEN_KEY, t) : sessionStorage.removeItem(ADMIN_TOKEN_KEY); } catch {}
+    }
+    async function restoreAdminSession() {
+      let t = null;
+      try { t = sessionStorage.getItem(ADMIN_TOKEN_KEY); } catch {}
+      if (!t) return;
+      const r = await callOtpApi('admin-check', { token: t });
+      if (r && r.ok) { adminToken = t; isAdminSession = true; } else { setAdminToken(null); }
+    }
+    restoreAdminSession();
     let sidebarFilterText = '';
 
     function getMascotPointerCoords(e) {
@@ -1375,8 +1361,6 @@
       }
     }
 
-    const DEFAULT_ADMIN_PHONES = ['01207670432'];
-    const DEFAULT_ADMIN_PASS = '1478';
     const DEFAULT_STUDENT_CODES = [];
     const THEME_KEY = 'prog_bacc_theme_v1';
     const NOTES_KEY = 'prog_bacc_notes_v1';
@@ -1386,9 +1370,6 @@
     const STUDENTS_LIST_KEY = 'prog_bacc_students_registry_v1';
     const EXAM_SCORES_KEY = 'prog_bacc_exam_scores_v1';
     const ADMIN_CODES_KEY = 'prog_bacc_admin_codes_v1';
-    const ADMIN_PHONES_KEY = 'prog_bacc_admin_phones_v1';
-    const ADMIN_PASS_KEY = 'prog_bacc_admin_password_v1';
-    const WA_CONFIG_KEY = 'prog_bacc_wa_config_v1';
     const FINAL_EXAM_MODELS_MAP_KEY = 'prog_bacc_final_exam_models_v1';
     const TOTAL_FINAL_EXAM_MODELS = 10;
     const EXAM_DRAFTS_KEY = 'prog_bacc_exam_drafts_v1';
@@ -1546,20 +1527,6 @@
       if (gateBtn) {
         gateBtn.innerHTML = '<i class="fa-brands fa-whatsapp ml-1"></i>إرسال رمز واتساب وتأكيد';
       }
-    }
-
-    function getAdminPhones() {
-      try {
-        const list = JSON.parse(localStorage.getItem(ADMIN_PHONES_KEY) || 'null');
-        return Array.isArray(list) && list.length ? list : [...DEFAULT_ADMIN_PHONES];
-      } catch {
-        return [...DEFAULT_ADMIN_PHONES];
-      }
-    }
-
-    function getAdminPassword() {
-      const savedPass = localStorage.getItem(ADMIN_PASS_KEY);
-      return savedPass && savedPass.trim() ? savedPass : DEFAULT_ADMIN_PASS;
     }
 
     function getLessonVideosMap() {
@@ -3887,6 +3854,8 @@
       } catch {}
 
       const editor = document.getElementById('notes-editor');
+      pdfRenderToken++;
+      revokePdfPageUrls();
       const pdfContainer = editor?.querySelector('[data-pdf-pages-container="true"]');
       if (pdfContainer) {
         pdfContainer.remove();
@@ -3901,6 +3870,25 @@
       }
     }
 
+    // ===== أداء عرض الـ PDF =====
+    // الصفحات تُحفظ كروابط blob خفيفة بدل base64 ضخم داخل الصفحة، وتُرسم صفحة واحدة في كل مرة مع إفساح المجال للمتصفح
+    let pdfRenderToken = 0;
+    let pdfPageBlobUrls = [];
+    function revokePdfPageUrls() {
+      pdfPageBlobUrls.forEach(u => { try { URL.revokeObjectURL(u); } catch {} });
+      pdfPageBlobUrls = [];
+    }
+    const PDF_PAGE_TARGET_WIDTH = 900;
+    const PDF_PAGE_MAX_PIXELS = 1200000;
+
+    function getNotesHtmlWithoutPdf(editorEl) {
+      if (!editorEl) return '';
+      if (!editorEl.querySelector('[data-pdf-pages-container="true"]')) return editorEl.innerHTML || '';
+      const clone = editorEl.cloneNode(true);
+      clone.querySelectorAll('[data-pdf-pages-container="true"]').forEach(n => n.remove());
+      return clone.innerHTML || '';
+    }
+
     async function renderPdfPagesIntoNotesEditor(fileOrArrayBuffer, fileName) {
       const editor = document.getElementById('notes-editor');
       if (!editor) return;
@@ -3909,6 +3897,8 @@
       if (existingPdfBlock) {
         existingPdfBlock.remove();
       }
+      const renderToken = ++pdfRenderToken;
+      revokePdfPageUrls();
 
       await ensurePdfJs();
       if (!window.pdfjsLib) {
@@ -3916,6 +3906,7 @@
         return;
       }
 
+      let loadingTask = null;
       try {
         if (window.pdfjsLib.GlobalWorkerOptions) {
           window.pdfjsLib.GlobalWorkerOptions.workerSrc =
@@ -3925,7 +3916,7 @@
         const dataSource = fileOrArrayBuffer instanceof ArrayBuffer
           ? { data: fileOrArrayBuffer }
           : fileOrArrayBuffer;
-        const loadingTask = window.pdfjsLib.getDocument(dataSource);
+        loadingTask = window.pdfjsLib.getDocument(dataSource);
         const pdfDoc = await loadingTask.promise;
         const numPages = pdfDoc.numPages || 0;
 
@@ -3935,23 +3926,33 @@
         }
 
         const maxPages = Math.min(numPages, 80);
-        const renderSinglePage = async (pageNum, scale = 1.0) => {
+        const renderSinglePage = async (pageNum) => {
           const page = await pdfDoc.getPage(pageNum);
+          const base = page.getViewport({ scale: 1 });
+          // نحدد الدقة حسب عرض ثابت وسقف لعدد البكسلات، فلا تتضخم الصفحات كبيرة المقاس أو عالية الجودة
+          let scale = Math.min(PDF_PAGE_TARGET_WIDTH / Math.max(1, base.width), 2.5);
+          const pixels = base.width * base.height * scale * scale;
+          if (pixels > PDF_PAGE_MAX_PIXELS) scale *= Math.sqrt(PDF_PAGE_MAX_PIXELS / pixels);
           const viewport = page.getViewport({ scale });
           const canvas = document.createElement('canvas');
-          const context = canvas.getContext('2d', { alpha: false, desynchronized: true });
+          const context = canvas.getContext('2d', { alpha: false });
           canvas.width = Math.max(1, Math.round(viewport.width));
           canvas.height = Math.max(1, Math.round(viewport.height));
 
           await page.render({ canvasContext: context, viewport }).promise;
-          const dataUrl = canvas.toDataURL('image/jpeg', 0.72);
+          // toBlob يضغط الصورة دون تجميد الواجهة (عكس toDataURL)
+          const blob = await new Promise(res => canvas.toBlob(res, 'image/jpeg', 0.8));
           canvas.width = 0;
           canvas.height = 0;
-          return { pageNum, dataUrl };
+          try { page.cleanup(); } catch {}
+          const url = blob ? URL.createObjectURL(blob) : '';
+          if (url) pdfPageBlobUrls.push(url);
+          return { pageNum, url };
         };
 
         // عرض الصفحة الأولى فوراً لسرعة الظهور دون انتظار باقي الصفحات
-        const firstPage = await renderSinglePage(1, 1.0);
+        const firstPage = await renderSinglePage(1);
+        if (renderToken !== pdfRenderToken) { revokePdfPageUrls(); return; }
 
         const container = document.createElement('div');
         container.setAttribute('data-pdf-pages-container', 'true');
@@ -3991,7 +3992,7 @@
             <div id="pdf-carousel-viewport" class="pdf-carousel-viewport">
               <div id="pdf-carousel-track" class="pdf-carousel-track">
                 <div class="pdf-carousel-slide" data-pdf-slide-index="0" aria-hidden="false">
-                  <img src="${firstPage.dataUrl}" alt="صفحة 1 من ${escapeHtmlAttr(fileName || 'PDF')}" loading="eager" decoding="sync" />
+                  <img src="${firstPage.url}" alt="صفحة 1 من ${escapeHtmlAttr(fileName || 'PDF')}" decoding="async" />
                 </div>
               </div>
             </div>
@@ -4014,53 +4015,47 @@
         bindPdfCarouselGestures(container);
         updatePdfCarouselControls(container);
 
-        // تجهيز باقي الصفحات في دفعات متوازية سريعة دون تعطيل الصفحة الأولى
+        // باقي الصفحات تُرسم واحدة تلو الأخرى مع استراحة قصيرة، فتبقى الواجهة سريعة الاستجابة
         if (maxPages > 1) {
           const track = container.querySelector('#pdf-carousel-track');
           const dotsWrap = container.querySelector('#pdf-carousel-dots');
-          const batchSize = 6;
 
-          for (let start = 2; start <= maxPages; start += batchSize) {
-            const batchNums = [];
-            for (let p = start; p < start + batchSize && p <= maxPages; p++) {
-              batchNums.push(p);
+          for (let p = 2; p <= maxPages; p++) {
+            if (renderToken !== pdfRenderToken || !container.isConnected) break;
+            const item = await renderSinglePage(p);
+            if (renderToken !== pdfRenderToken || !container.isConnected) break;
+
+            const idx = item.pageNum - 1;
+            if (track) {
+              const slide = document.createElement('div');
+              slide.className = 'pdf-carousel-slide';
+              slide.setAttribute('data-pdf-slide-index', String(idx));
+              slide.setAttribute('aria-hidden', 'true');
+              const img = document.createElement('img');
+              img.decoding = 'async';
+              img.alt = `صفحة ${item.pageNum} من ${fileName || 'PDF'}`;
+              img.src = item.url;
+              slide.appendChild(img);
+              track.appendChild(slide);
             }
-            const batchResults = await Promise.all(batchNums.map(p => renderSinglePage(p, 0.95)));
-
-            batchResults.forEach(item => {
-              const idx = item.pageNum - 1;
-              if (track) {
-                const slide = document.createElement('div');
-                slide.className = 'pdf-carousel-slide';
-                slide.setAttribute('data-pdf-slide-index', String(idx));
-                slide.setAttribute('aria-hidden', 'true');
-                const img = document.createElement('img');
-                img.src = item.dataUrl;
-                img.alt = `صفحة ${item.pageNum} من ${fileName || 'PDF'}`;
-                img.loading = 'eager';
-                img.decoding = 'async';
-                img.decode?.().catch(() => {});
-                slide.appendChild(img);
-                track.appendChild(slide);
-              }
-              if (dotsWrap) {
-                const dot = document.createElement('button');
-                dot.type = 'button';
-                dot.setAttribute('data-pdf-dot-index', String(idx));
-                dot.onclick = () => goToPdfPage(idx);
-                dot.setAttribute('aria-label', `الانتقال إلى صفحة ${item.pageNum}`);
-                dot.className = 'h-2.5 w-2.5 rounded-full bg-slate-400/60 hover:bg-slate-400 transition-all cursor-pointer';
-                dotsWrap.appendChild(dot);
-              }
-            });
-
+            if (dotsWrap) {
+              const dot = document.createElement('button');
+              dot.type = 'button';
+              dot.setAttribute('data-pdf-dot-index', String(idx));
+              dot.onclick = () => goToPdfPage(idx);
+              dot.setAttribute('aria-label', `الانتقال إلى صفحة ${item.pageNum}`);
+              dot.className = 'h-2.5 w-2.5 rounded-full bg-slate-400/60 hover:bg-slate-400 transition-all cursor-pointer';
+              dotsWrap.appendChild(dot);
+            }
             updatePdfCarouselControls(container);
-            await new Promise(r => setTimeout(r, 0));
+            await new Promise(r => setTimeout(r, 25));
           }
         }
       } catch (err) {
         console.error('PDF render error:', err);
         showToast('تعذر تحويل صفحات ملف PDF إلى صور، ولكن تم إرفاق الملف بنجاح.', 'info');
+      } finally {
+        try { loadingTask && loadingTask.destroy(); } catch {}
       }
     }
 
@@ -4376,7 +4371,7 @@
       try {
         localStorage.setItem(NOTES_KEY, JSON.stringify({
           title: titleEl.value || '',
-          html: editorEl.innerHTML || '',
+          html: getNotesHtmlWithoutPdf(editorEl),
           updatedAt: new Date().toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' })
         }));
         if (statusEl) {
@@ -4410,7 +4405,7 @@
 
     function downloadNotesAsWord() {
       const title = (document.getElementById('notes-title')?.value || 'ملاحظاتي').trim() || 'ملاحظاتي';
-      const content = document.getElementById('notes-editor')?.innerHTML || '';
+      const content = getNotesHtmlWithoutPdf(document.getElementById('notes-editor'));
       const docHtml = `
         <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
         <head><meta charset="utf-8"><title>${escapeHtmlAttr(title)}</title></head>
@@ -4798,14 +4793,6 @@
       }
     }
 
-    function getWhatsAppConfig() {
-      try {
-        return JSON.parse(localStorage.getItem(WA_CONFIG_KEY) || '{}') || {};
-      } catch {
-        return {};
-      }
-    }
-
     function normalizePhone(phone) {
       return String(phone || '').replace(/[^\d]/g, '');
     }
@@ -4857,13 +4844,6 @@
       if (!modal) return;
       modal.classList.add('hidden');
       modal.classList.remove('flex');
-    }
-
-    async function sendAutomaticWhatsAppOtp(studentIntlPhone, otpCode, studentName) {
-      return sendAutomaticWhatsAppMessage(
-        studentIntlPhone,
-        `مرحباً ${studentName}، كود تأكيد الدخول لمنصة البرمجة والذكاء الاصطناعي هو: ${otpCode}`
-      );
     }
 
     function completeStudentSession(studentRecord) {
@@ -4970,8 +4950,7 @@
           return;
         }
         pendingOtpData = { name, phone, parentPhone, code, studentIntl };
-        document.getElementById('wa-send-link')?.classList.add('hidden');
-        otpSection?.classList.remove('hidden');
+                otpSection?.classList.remove('hidden');
         if (submitBtn) {
           submitBtn.innerHTML = '<i class="fa-solid fa-check-circle ml-2"></i>تأكيد الكود وإتمام التسجيل';
         }
@@ -4999,58 +4978,43 @@
       event.preventDefault();
       const phone = normalizePhone(document.getElementById('admin-login-phone')?.value);
       const password = document.getElementById('admin-login-password')?.value || '';
-      const allowedPhones = getAdminPhones().map(normalizePhone);
-
-      if (!allowedPhones.includes(phone)) {
-        showToast('هذا الرقم غير مسجل ضمن أرقام الأدمن المصرح لها.', 'error');
+      if (!phone || !password) {
+        showToast('اكتب رقم الأدمن والباسورد الموحد.', 'error');
         return;
       }
-      if (password !== getAdminPassword()) {
-        showToast('الباسورد الموحد للأدمن غير صحيح.', 'error');
-        return;
-      }
+      const adminIntl = toWhatsAppInternational(phone);
+      const submitBtn = document.getElementById('admin-login-submit-btn');
 
       if (!pendingAdminOtpData || pendingAdminOtpData.phone !== phone || pendingAdminOtpData.source !== 'login') {
-        const otpCode = String(Math.floor(100000 + Math.random() * 900000));
-        const adminIntl = toWhatsAppInternational(phone);
-        pendingAdminOtpData = { phone, otpCode, source: 'login' };
-
-        const waMsg = encodeURIComponent(
-          `رمز تأكيد دخول الأدمن لمنصة البرمجة والذكاء الاصطناعي: ${otpCode}`
-        );
-        const waLinkEl = document.getElementById('admin-login-wa-link');
-        if (waLinkEl) {
-          waLinkEl.href = `https://wa.me/${adminIntl}?text=${waMsg}`;
+        if (submitBtn) submitBtn.disabled = true;
+        const sent = await callOtpApi('otp-send', { phone: adminIntl, purpose: 'admin', password });
+        if (submitBtn) submitBtn.disabled = false;
+        if (!sent.ok) {
+          showToast(sent.error || 'تعذر إرسال الكود، حاول بعد قليل.', 'error');
+          return;
         }
-
+        pendingAdminOtpData = { phone, adminIntl, source: 'login' };
         document.getElementById('admin-login-otp-section')?.classList.remove('hidden');
-        const submitBtn = document.getElementById('admin-login-submit-btn');
         if (submitBtn) {
           submitBtn.innerHTML = '<i class="fa-solid fa-check-circle ml-2"></i>تأكيد رمز واتساب ودخول الأدمن';
         }
-
-        const autoSent = await sendAutomaticWhatsAppMessage(
-          adminIntl,
-          `رمز تأكيد دخول الأدمن لمنصة البرمجة والذكاء الاصطناعي هو: ${otpCode}`
-        );
-        if (autoSent) {
-          showToast('تم إرسال رمز التأكيد تلقائياً إلى واتساب رقم الأدمن.', 'success');
-        } else {
-          showToast('تم إنشاء رمز واتساب لرقم الأدمن. اضغط "فتح واتساب" أو أدخل الرمز لتأكيد الدخول.', 'info');
-        }
+        showToast('تم إرسال رمز التأكيد إلى واتساب رقم الأدمن.', 'success');
         return;
       }
 
       const enteredOtp = (document.getElementById('admin-login-otp-input')?.value || '').trim();
-      if (enteredOtp !== pendingAdminOtpData.otpCode) {
-        showToast('رمز واتساب للأدمن غير صحيح! تحقق من الرمز المرسل.', 'error');
+      const verified = await callOtpApi('otp-verify', { phone: pendingAdminOtpData.adminIntl, purpose: 'admin', code: enteredOtp });
+      if (!verified.ok) {
+        showToast(verified.error || 'رمز واتساب للأدمن غير صحيح!', 'error');
         return;
       }
 
+      if (!verified.token) { showToast('لم يصل توكن الجلسة من الخادم (تأكد من ضبط ADMIN_SESSION_SECRET).', 'error'); return; }
+      setAdminToken(verified.token);
+      isAdminSession = true;
       resetPendingAdminOtpUI();
       closeAuthModal();
       openAdminModal(true);
-      isAdminSession = true;
       showToast('تم تأكيد رقم الأدمن عبر رمز واتساب بنجاح.', 'success');
     }
 
@@ -5086,6 +5050,8 @@
     }
 
     function openAdminModal(skipGate = false) {
+      if (skipGate && !adminToken) skipGate = false;
+      if (!skipGate && adminToken && isAdminSession) skipGate = true;
       const modal = document.getElementById('admin-modal');
       const gate = document.getElementById('admin-pin-gate');
       const content = document.getElementById('admin-content');
@@ -5118,59 +5084,44 @@
     async function verifyAdminPin() {
       const phoneInput = normalizePhone(document.getElementById('admin-gate-phone')?.value);
       const passInput = document.getElementById('admin-pin-input')?.value || '';
-      const allowedPhones = getAdminPhones().map(normalizePhone);
-
-      if (!allowedPhones.includes(phoneInput)) {
-        showToast('رقم الأدمن غير مصرح له بالدخول.', 'error');
+      if (!phoneInput || !passInput) {
+        showToast('اكتب رقم الأدمن والباسورد الموحد.', 'error');
         return;
       }
-      if (passInput !== getAdminPassword()) {
-        showToast('الباسورد الموحد غير صحيح.', 'error');
-        return;
-      }
+      const adminIntl = toWhatsAppInternational(phoneInput);
+      const gateBtn = document.getElementById('admin-gate-verify-btn');
 
       if (!pendingAdminOtpData || pendingAdminOtpData.phone !== phoneInput || pendingAdminOtpData.source !== 'gate') {
-        const otpCode = String(Math.floor(100000 + Math.random() * 900000));
-        const adminIntl = toWhatsAppInternational(phoneInput);
-        pendingAdminOtpData = { phone: phoneInput, otpCode, source: 'gate' };
-
-        const waMsg = encodeURIComponent(
-          `رمز تأكيد فتح لوحة الأدمن لمنصة البرمجة والذكاء الاصطناعي: ${otpCode}`
-        );
-        const waLinkEl = document.getElementById('admin-gate-wa-link');
-        if (waLinkEl) {
-          waLinkEl.href = `https://wa.me/${adminIntl}?text=${waMsg}`;
+        if (gateBtn) gateBtn.disabled = true;
+        const sent = await callOtpApi('otp-send', { phone: adminIntl, purpose: 'admin', password: passInput });
+        if (gateBtn) gateBtn.disabled = false;
+        if (!sent.ok) {
+          showToast(sent.error || 'تعذر إرسال الكود، حاول بعد قليل.', 'error');
+          return;
         }
-
+        pendingAdminOtpData = { phone: phoneInput, adminIntl, source: 'gate' };
         document.getElementById('admin-gate-otp-section')?.classList.remove('hidden');
-        const gateBtn = document.getElementById('admin-gate-verify-btn');
         if (gateBtn) {
           gateBtn.innerHTML = '<i class="fa-solid fa-check-circle ml-1"></i>تأكيد رمز واتساب وفتح اللوحة';
         }
-
-        const autoSent = await sendAutomaticWhatsAppMessage(
-          adminIntl,
-          `رمز تأكيد فتح لوحة الأدمن لمنصة البرمجة والذكاء الاصطناعي هو: ${otpCode}`
-        );
-        if (autoSent) {
-          showToast('تم إرسال رمز التأكيد تلقائياً إلى واتساب رقم الأدمن.', 'success');
-        } else {
-          showToast('تم إنشاء رمز واتساب لرقم الأدمن. اضغط "فتح واتساب" أو أدخل الرمز لتأكيد الرقم.', 'info');
-        }
+        showToast('تم إرسال رمز التأكيد إلى واتساب رقم الأدمن.', 'success');
         return;
       }
 
       const enteredOtp = (document.getElementById('admin-gate-otp-input')?.value || '').trim();
-      if (enteredOtp !== pendingAdminOtpData.otpCode) {
-        showToast('رمز واتساب للأدمن غير صحيح! تحقق من الرمز المرسل.', 'error');
+      const verified = await callOtpApi('otp-verify', { phone: pendingAdminOtpData.adminIntl, purpose: 'admin', code: enteredOtp });
+      if (!verified.ok) {
+        showToast(verified.error || 'رمز واتساب للأدمن غير صحيح!', 'error');
         return;
       }
 
+      if (!verified.token) { showToast('لم يصل توكن الجلسة من الخادم (تأكد من ضبط ADMIN_SESSION_SECRET).', 'error'); return; }
+      setAdminToken(verified.token);
+      isAdminSession = true;
       resetPendingAdminOtpUI();
       document.getElementById('admin-pin-gate')?.classList.add('hidden');
       document.getElementById('admin-content')?.classList.remove('hidden');
       refreshAdminPanels();
-      isAdminSession = true;
       showToast('تم تأكيد رقم الأدمن عبر واتساب وفتح لوحة التحكم.', 'success');
     }
 
@@ -5270,49 +5221,6 @@
       cancelClearAllStudentCodes();
       refreshAdminPanels();
       showToast('تم التحقق بخطوتين ومسح جميع أكواد الطلاب بنجاح.', 'success');
-    }
-
-    function updateAdminPassword() {
-      const input = document.getElementById('new-admin-password');
-      const nextPass = (input?.value || '').trim();
-      if (nextPass.length < 4) {
-        showToast('كلمة المرور يجب أن تكون 4 أحرف على الأقل.', 'error');
-        return;
-      }
-      localStorage.setItem(ADMIN_PASS_KEY, nextPass);
-      if (input) input.value = '';
-      showToast('تم تحديث الباسورد الموحد للأدمن بنجاح!', 'success');
-    }
-
-    function addAdminPhone() {
-      const input = document.getElementById('new-admin-phone');
-      const phone = normalizePhone(input?.value);
-      if (phone.length < 8) {
-        showToast('أدخل رقم تليفون صحيح.', 'error');
-        return;
-      }
-      const phones = getAdminPhones();
-      if (!phones.map(normalizePhone).includes(phone)) {
-        phones.push(phone);
-        localStorage.setItem(ADMIN_PHONES_KEY, JSON.stringify(phones));
-      }
-      if (input) input.value = '';
-      refreshAdminPanels();
-      showToast('تمت إضافة رقم الأدمن بنجاح.', 'success');
-    }
-
-    function removeAdminPhone(phoneToRemove) {
-      const phones = getAdminPhones().filter(p => p !== phoneToRemove);
-      if (!phones.length) return;
-      localStorage.setItem(ADMIN_PHONES_KEY, JSON.stringify(phones));
-      refreshAdminPanels();
-    }
-
-    function saveWhatsAppConfig() {
-      const instanceId = (document.getElementById('wa-instance-id')?.value || '').trim();
-      const token = (document.getElementById('wa-token')?.value || '').trim();
-      localStorage.setItem(WA_CONFIG_KEY, JSON.stringify({ instanceId, token }));
-      showToast('تم حفظ إعدادات إرسال الواتساب التلقائي.', 'success');
     }
 
     function clearDemoRecords() {
@@ -5727,26 +5635,6 @@
     }
 
     // ---------- واتساب التلقائي (UltraMsg) ----------
-    async function sendAutomaticWhatsAppMessage(toIntlPhone, body) {
-      const cfg = getWhatsAppConfig();
-      const instanceId = String(cfg.instanceId || '').trim();
-      const token = String(cfg.token || '').trim();
-      if (!instanceId || !token || !toIntlPhone) return false;
-      try {
-        const params = new URLSearchParams({ token, to: toIntlPhone, body: String(body || '') });
-        const res = await fetch(`https://api.ultramsg.com/${encodeURIComponent(instanceId)}/messages/chat`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: params.toString()
-        });
-        if (!res.ok) return false;
-        const data = await res.json().catch(() => null);
-        return !(data && data.error);
-      } catch {
-        return false;
-      }
-    }
-
     // ---------- بوابة الدخول ----------
     function resetStudentOtpUI() {
       pendingOtpData = null;
@@ -5842,7 +5730,8 @@
       if (titleEl) titleEl.value = saved.title || '';
       if (editorEl && saved.html) {
         editorEl.innerHTML = saved.html;
-        hydrateExistingPdfCarousel(editorEl);
+        // صفحات PDF المحفوظة قديماً (base64 ثقيلة) تُزال لتسريع فتح الموقع
+        editorEl.querySelectorAll('[data-pdf-pages-container="true"]').forEach(n => n.remove());
       }
       if (statusEl && saved.updatedAt) {
         statusEl.textContent = `آخر حفظ (${saved.updatedAt}) ✓`;
@@ -6246,22 +6135,6 @@
           });
         }
       }
-
-      const phonesListEl = document.getElementById('admin-phones-list');
-      if (phonesListEl) {
-        const phones = getAdminPhones();
-        phonesListEl.innerHTML = phones.map(p => `
-          <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-mono text-xs font-bold">
-            ${escapeHtmlAttr(p)}
-            ${phones.length > 1 ? `<button type="button" onclick="removeAdminPhone('${escapeHtmlAttr(p)}')" class="text-rose-500 hover:text-rose-400"><i class="fa-solid fa-xmark"></i></button>` : ''}
-          </span>`).join('');
-      }
-
-      const waCfg = getWhatsAppConfig();
-      const instEl = document.getElementById('wa-instance-id');
-      const tokEl = document.getElementById('wa-token');
-      if (instEl && waCfg.instanceId && !instEl.value) instEl.value = waCfg.instanceId;
-      if (tokEl && waCfg.token && !tokEl.value) tokEl.value = waCfg.token;
 
       const cloudCfg = getCloudSyncConfig();
       const cEn = document.getElementById('cloud-enabled');
